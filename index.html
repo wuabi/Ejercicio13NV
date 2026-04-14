@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <title>Ventas por Vendedor</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1 id="titulo">Sistema de Ventas</h1>
+
+        <div class="formulario">
+
+            <div class="campo">
+                <label for="txtVendedor">Nombre del Vendedor: </label>
+                <input type="text" id="txtVendedor" placeholder="Ingrese el nombre del vendedor">
+            </div>
+
+            <div class="campo">
+                <label for="txtVenta">Monto de Venta: </label>
+                <input type="number" id="txtVenta" placeholder="Ingrese el monto de venta">
+            </div>
+
+            <div class="campo">
+                <label for="txtComision">Comision: </label>
+                <input type="number" id="txtComision" placeholder="Ingrese la comision">
+            </div>
+
+            <div class="campo boton">
+                <button id="btnAgregar">Registrar Venta</button>
+            </div>
+
+        </div>
+
+        <p id="mensaje" class="mensaje"></p>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Listado de Ventas</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Vendedor</th>
+                    <th>Monto Venta</th>
+                    <th>Comision</th>
+                    <th>Ganancia Comision</th>
+                    <th>Total Recibido</th>
+                </tr>
+            </thead>
+
+            <tbody id="detalleVenta"></tbody>
+        </table>
+
+    </div>
+
+    <div class="card resumen">
+
+        <p><strong>Total vendido: </strong> <span id="lblTotalV">0</span></p>
+        <p><strong>Total comisiones: </strong> <span id="lblTotalC">0</span></p>
+        <p><strong>Mayor venta: </strong> <span id="lblMayor">0</span></p>
+        <p><strong>Menor venta: </strong> <span id="lblMenor">0</span></p>
+
+    </div>
+
+    <script src="renderer.js"></script>
+
+</body>
+
+</html>
